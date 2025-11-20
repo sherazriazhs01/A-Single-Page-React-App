@@ -1,0 +1,62 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+header.logo{
+    width: 30px;
+    height: 30px;
+    filter: drop-shadow(0 0 4px grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+
+}
+header .logo h4{
+    width: 30%;
+    height: 30%;
+    color: white;
+    font-weight: bold;
+
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #fff;
+    transition: all 0.3s linear;
+
+}
+nav ul li a:hover{
+    color: rgb(105, 102, 102);
+}
+.social-icons,
+.youtube,
+.facebook,.instagram,.linkedin{
+   color: #fff; 
+   font-size: 1.2rem;
+   transition: all .5s linear;
+}
+.social-icons{
+    display: flex;
+    gap: 1rem;
+}
+.social-icons,
+.youtube,
+.facebook,.instagram,.linkedin{
+  transform: scale(1.1);
+}
